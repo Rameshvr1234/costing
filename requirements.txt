@@ -1,0 +1,14 @@
+# Print Costing Agent Requirements
+
+# Core dependencies
+flask==3.0.0
+flask-cors==4.0.0
+
+# For API documentation (optional)
+flasgger==0.9.7.1
+
+# For better data handling (optional)
+pandas==2.1.4
+
+# Testing (optional)
+pytest==7.4.3
