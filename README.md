@@ -1,9 +1,37 @@
 # GS Printing Costing Calculator
 
-A Python-based cost calculation system for printing jobs based on material costs, printing rates, lamination, and die cutting.
+A comprehensive Python-based cost calculation system for printing jobs with **two powerful tools**:
 
-## Features
+## 🎯 Two Systems Available
 
+### 1. 🖨️ Print Expert Agent (AI-Powered - RECOMMENDED)
+**File:** `print_expert_agent.py`
+
+Intelligent agent that analyzes jobs like a professional print expert:
+- 🧮 **Automatic imposition calculation** - Figures out optimal piece layout on sheets
+- 📊 **Smart material selection** - Recommends best material for your job type
+- 💰 **Cost optimization** - Finds quantity break points for better pricing
+- ✨ **Finish comparison** - Shows cost impact of lamination and die options
+- ⚠️ **Expert warnings** - Alerts about setup costs, efficiency issues
+- 💡 **Professional tips** - Industry best practices and recommendations
+- 📈 **Alternative analysis** - Compares multiple materials side-by-side
+
+**Quick Start:**
+```bash
+python3 print_expert_agent.py  # Interactive expert mode
+python3 expert_demo.py         # See 7 demonstration scenarios
+```
+
+**Use this when:** You want professional guidance, material recommendations, and optimization
+
+See [EXPERT_AGENT_GUIDE.md](EXPERT_AGENT_GUIDE.md) for complete documentation.
+
+---
+
+### 2. 🧮 Basic Costing Calculator
+**File:** `costing_calculator.py`
+
+Direct calculation engine for when you know exactly what you need:
 - Load pricing parameters and material catalog from CSV
 - Calculate board/material costs based on weight and GSM
 - Calculate printing costs with slab-based pricing (first 1000 vs additional)
@@ -12,6 +40,31 @@ A Python-based cost calculation system for printing jobs based on material costs
 - Automatic GST calculation
 - Interactive CLI interface
 - Programmatic API for custom integrations
+
+**Quick Start:**
+```bash
+python3 costing_calculator.py  # Interactive calculator
+python3 example_usage.py       # See example scenarios
+```
+
+**Use this when:** You already know material, quantity, and specifications
+
+---
+
+## Features Comparison
+
+| Feature | Basic Calculator | Expert Agent |
+|---------|-----------------|--------------|
+| Cost Calculation | ✅ | ✅ |
+| Material Catalog | ✅ | ✅ |
+| GST Calculation | ✅ | ✅ |
+| Imposition Analysis | ❌ | ✅ |
+| Material Recommendation | ❌ | ✅ |
+| Quantity Optimization | ❌ | ✅ |
+| Finish Comparison | ❌ | ✅ |
+| Spoilage Calculation | ❌ | ✅ |
+| Expert Tips & Warnings | ❌ | ✅ |
+| Job Type Intelligence | ❌ | ✅ |
 
 ## Installation
 
@@ -223,6 +276,36 @@ Print all available materials with specifications.
 
 #### `print_pricing()`
 Print all pricing parameters.
+
+## 🚀 Next Steps
+
+### For Beginners
+1. Run `python3 expert_demo.py` to see demonstrations
+2. Try `python3 print_expert_agent.py` for interactive expert mode
+3. Experiment with different job types and quantities
+
+### For Developers
+1. Check `EXPERT_AGENT_GUIDE.md` for full API documentation
+2. Review `print_expert_agent.py` for integration examples
+3. Use `costing_calculator.py` as a base for custom applications
+
+### For Production Use
+- The Expert Agent provides the most intelligent recommendations
+- Basic Calculator is faster for high-volume batch processing
+- Both use the same underlying pricing from CSV
+
+## Files Overview
+
+| File | Purpose |
+|------|---------|
+| `GS_Final_Printing_Costing_System.csv` | Pricing data and material catalog |
+| `costing_calculator.py` | Basic calculation engine |
+| `print_expert_agent.py` | AI-powered expert system |
+| `example_usage.py` | Basic calculator examples |
+| `expert_demo.py` | Expert agent demonstrations |
+| `quick_test_expert.py` | Quick test script |
+| `README.md` | This file |
+| `EXPERT_AGENT_GUIDE.md` | Complete expert agent documentation |
 
 ## License
 
