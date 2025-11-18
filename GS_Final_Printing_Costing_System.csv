@@ -1,0 +1,18 @@
+Parameter,Value,Description,,
+Board Rate/kg,78,? per kg board (for 170 gsm or current job),,
+Lamination rate per 100 sq.in,0.7,? per 100 sq.in,,
+Printing first 1000 (Slab),2500,? for first 1000 impressions (normal jobs),,
+Printing each extra 1000 (Slab),500,? for each additional 1000 impressions (normal jobs),,
+Die making per die,2500,? per die,,
+Die cutting per 1000,500,? per 1000 copies,,
+GST %,18,Tax Percentage,,
+Book Inside Print Rate per Signature,2500,? per 4-page / 8-page inside signature,,
+Book Cover Print Rate,2500,? per cover form,,
+,,,,
+Material Name,Category,Width (inch),Height (inch),GSM
+170 GSM Art / Maplitho - 25x36,Art/Maplitho,25,36,170
+350 GSM Art Board - Demy 23x36,Art Board,23,36,350
+300 GSM Art Board - Demy 23x36,Art Board,23,36,300
+400 GSM Art Board - Double Demy 28x40,Art Board,28,40,400
+300 GSM SBS Board - Demy 23x36,SBS,23,36,300
+350 GSM Duplex Grey Back 23x36,Duplex,23,36,350
